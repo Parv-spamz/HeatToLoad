@@ -1,5 +1,6 @@
 [build]
-  publish = "web"
+  base = "web"
+  publish = "."
   command = ""
 
 [[headers]]
